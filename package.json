@@ -1,0 +1,1 @@
+{"description":"make.fun entry for The Alarm Clock's Funniest Excuse: score hand-written one-line excuses in the alarm clock's own voice against the judge brief and write the winner to entry.txt.","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"alarm-clock-funniest-excuse-01","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
